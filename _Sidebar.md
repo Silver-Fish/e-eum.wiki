@@ -8,6 +8,6 @@
 - [JIRA](https://github.com/Silver-Fish/e-eum/wiki/JIRA)
 - [Front](https://github.com/Silver-Fish/e-eum/wiki/Front)
 - [Back](https://github.com/Silver-Fish/e-eum/wiki/Back)
-# 회의록
-- Sub2(https://github.com/Silver-Fish/e-eum/wiki/Sub2)
-- Sub3(https://github.com/Silver-Fish/e-eum/wiki/Sub3)
+## 회의록
+- [Sub2](https://github.com/Silver-Fish/e-eum/wiki/Sub2)
+- [Sub3](https://github.com/Silver-Fish/e-eum/wiki/Sub3)
