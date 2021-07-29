@@ -1,3 +1,4 @@
+## [HOME🏡](https://github.com/Silver-Fish/e-eum/wiki)
 ## 기획문서📃
 - [기획서](https://github.com/Silver-Fish/e-eum/wiki/proposal)
 - [요구사항 명세서](https://github.com/Silver-Fish/e-eum/wiki/requirement)
