@@ -6,11 +6,11 @@
 <br/>
 
 2. 팀규칙
-    - [은붕어 규칙🐠](/팀규칙/은붕어 규칙)
-    - [GIT](/팀규칙/GIT)
-    - [JIRA](/팀규칙/JIRA)
-    - [Front](/팀규칙/Front)
-    - [Back](/팀규칙/Back)
+    - [은붕어 규칙🐠](/은붕어 규칙)
+    - [GIT](/GIT)
+    - [JIRA](/JIRA)
+    - [Front](/Front)
+    - [Back](/Back)
 
 <br/>
 
